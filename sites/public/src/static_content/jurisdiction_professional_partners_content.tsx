@@ -1,180 +1,179 @@
 import { t } from "@bloom-housing/ui-components"
-import { Link } from "@bloom-housing/ui-seeds"
 import { ContactCardProps } from "../components/shared/ContactCard"
 import { FaqCategory, FaqContent } from "../patterns/FrequentlyAskedQuestions"
+import Markdown from "markdown-to-jsx"
+
+const hrefFormatter = (link: string, text = "", isEmail = false): string => {
+  const href = isEmail ? `mailto:${link}` : link
+  const content = text ? text : link
+
+  return `<a className='lined' href='${href}' target='_blank'>${content}</a>`
+}
 
 export const getProfessionalPartnersContent = (): FaqContent => {
-  const email = t("professionalPartners.contactEmail")
+  const contactEmail = t("professionalPartners.contactEmail")
+  const partnersEmail = t("professionalPartners.partnersEmail")
+  const partnersSite = t("professionalPartners.partnersSite")
 
-  const whatIsHousingPortal: FaqCategory = {
-    title: t("professionalPartners.dev.whatIsTheDoorway"),
+  const partners: FaqCategory = {
+    title: "",
     faqs: [
       {
-        question: t("professionalPartners.dev.whatIsTheDoorway"),
+        question: t("professionalPartners.whatIsTheDoorwayPlatform.question"),
         answer: (
-          <>
-            <span>{t("professionalPartners.dev.whatIsTheDoorwayResp1")}</span>
-            <br />
-            <br />
-            <span>{t("professionalPartners.dev.whatIsTheDoorwayResp2")}</span>
-            <Link href={t("professionalPartners.partnersSite")}>
-              {t("professionalPartners.partnersSite")}
-            </Link>
-          </>
+          <Markdown>
+            {t("professionalPartners.whatIsTheDoorwayPlatform.answer", {
+              partnersSite: hrefFormatter(partnersSite),
+            })}
+          </Markdown>
         ),
       },
       {
-        question: t("professionalPartners.dev.whyDoWeNeedDoorway"),
-        answer: <>{t("professionalPartners.dev.whyDoWeNeedDoorwayResp")}</>,
-      },
-    ],
-  }
-  const whatIsTheRole: FaqCategory = {
-    title: t("professionalPartners.dev.whatIsTheRoleOfDevelopers"),
-    faqs: [
-      {
-        question: t("professionalPartners.dev.whatIsTheRoleOfDevelopers"),
+        question: t("professionalPartners.listDeedRestrictedRentalUnits.question"),
         answer: (
-          <span>
-            {t("professionalPartners.dev.whatIsTheRoleOfDevelopersResp")}
-            <Link href={`mailto:${email}`}>{email}</Link>
-          </span>
+          <Markdown>
+            {t("professionalPartners.listDeedRestrictedRentalUnits.answer", {
+              contactEmail: hrefFormatter(contactEmail),
+              partnersSite: hrefFormatter(partnersSite),
+            })}
+          </Markdown>
         ),
       },
       {
-        question: t("professionalPartners.dev.whatAreTheBenefitsOfDevelopers"),
+        question: t("professionalPartners.whatAreTheBenefits.question"),
         answer: (
-          <ul className="ml-5">
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp1")}</li>
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp2")}</li>
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp3")}</li>
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp4")}</li>
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp5")}</li>
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp6")}</li>
-            <li>{t("professionalPartners.dev.whatAreTheBenefitsOfDevelopersResp7")}</li>
-          </ul>
-        ),
-      },
-    ],
-  }
-  const howDoesListingWork: FaqCategory = {
-    title: t("professionalPartners.dev.howDoesListingWork"),
-    faqs: [
-      {
-        question: t("professionalPartners.dev.whatKindOfProperties"),
-        answer: <>{t("professionalPartners.dev.whatKindOfPropertiesResp")}</>,
-      },
-      {
-        question: t("professionalPartners.dev.howDoWeListProperty"),
-        answer: (
-          <>
-            {t("professionalPartners.dev.howDoWeListPropertyResp1")}
-            <ul className="ml-5">
-              <li>
-                {t("professionalPartners.dev.howDoWeListPropertyResp2a")}
-                <Link href={t("professionalPartners.partnersSite")}>
-                  {t("professionalPartners.partnersSite")}
-                </Link>
-              </li>
-              <li>
-                {t("professionalPartners.dev.howDoWeListPropertyResp3a")}
-                <Link href={`mailto:${email}`}>{email}</Link>
-                {t("professionalPartners.dev.howDoWeListPropertyResp3b")}
-              </li>
-              <li>
-                {t("professionalPartners.dev.howDoWeListPropertyResp4")}
-                <ul className="ml-5">
-                  <li>
-                    {t("professionalPartners.dev.howDoWeListPropertyResp4a1")}
-                    <Link href={`mailto:${email}`}>{email}</Link>
-                    {t("professionalPartners.dev.howDoWeListPropertyResp4a2")}
-                    <ul className="ml-5">
-                      <li>{t("professionalPartners.dev.howDoWeListPropertyResp4aInfo")}</li>
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
                     </ul>
-                  </li>
-                  <li>{t("professionalPartners.dev.howDoWeListPropertyResp4b")}</li>
-                  <li>{t("professionalPartners.dev.howDoWeListPropertyResp4c")}</li>
-                  <li>
-                    {t("professionalPartners.dev.howDoWeListPropertyResp4d1")}
-                    <Link href={`mailto:${email}`}>{email}</Link>
-                    {t("professionalPartners.dev.howDoWeListPropertyResp4d2")}
-                  </li>
-                </ul>
-              </li>
-            </ul>
-          </>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("professionalPartners.whatAreTheBenefits.answer")}
+          </Markdown>
         ),
       },
       {
-        question: t("professionalPartners.dev.whatIfIHaveAnAccount"),
+        question: t("professionalPartners.whatDoesItCost.question"),
         answer: (
           <>
-            {t("professionalPartners.dev.whatIfIHaveAnAccountResp1")}
-            <ul className="ml-5">
-              <li>
-                {t("professionalPartners.dev.whatIfIHaveAnAccountResp2a")}
-                <a href={`mailto:${t("professionalPartners.partnersEmail")}`}>
-                  {t("professionalPartners.partnersEmail")}
-                </a>
-                {t("professionalPartners.dev.whatIfIHaveAnAccountResp2b")}
-              </li>
-            </ul>
+            {t("professionalPartners.whatDoesItCost.answer")}
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">{t("professionalPartners.whatDoesItCost.answer.col1row1")}</th>
+                  <th scope="col">{t("professionalPartners.whatDoesItCost.answer.col1row2")}</th>
+                  <th scope="col">{t("professionalPartners.whatDoesItCost.answer.col1row3")}</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col2row1")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col2row2")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col2row3")}</td>
+                </tr>
+                <tr>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col3row1")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col3row2")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col3row3")}</td>
+                </tr>
+                <tr>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col4row1")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col4row2")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col4row3")}</td>
+                </tr>
+                <tr>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col5row1")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col5row2")}</td>
+                  <td>{t("professionalPartners.whatDoesItCost.answer.col5row3")}</td>
+                </tr>
+              </tbody>
+            </table>
+            {t("professionalPartners.whatDoesItCost.answer1")}
+            <br></br>
+            {t("professionalPartners.whatDoesItCost.answer2")}
           </>
         ),
       },
       {
-        question: t("professionalPartners.dev.howCanWeGetInvolved"),
-        answer: (
-          <>
-            {t("professionalPartners.dev.howCanWeGetInvolvedResp1")}
-            <Link href={`mailto:${email}`}>{email}</Link>
-          </>
-        ),
-      },
-    ],
-  }
-  const jurisdictions: FaqCategory = {
-    title: t("professionalPartners.jurisdictions"),
-    faqs: [
-      {
-        question: t("professionalPartners.jurisdictions.whatIsTheRole"),
-        answer: (
-          <span>
-            {t("professionalPartners.jurisdictions.whatIsTheRoleResp")}
-            <Link href={`mailto:${email}`}>{email}</Link>
-          </span>
-        ),
+        question: t("professionalPartners.whyDoWeNeedDoorway.question"),
+        answer: <Markdown>{t("professionalPartners.whyDoWeNeedDoorway.answer")}</Markdown>,
       },
       {
-        question: t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictions"),
+        question: t("professionalPartners.howDoesListingWork.question"),
         answer: (
-          <ul className="ml-5">
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp1")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp2")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp3")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp4")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp5")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp6")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp7")}</li>
-            <li>{t("professionalPartners.jurisdictions.benefitsOfLocalJurisdictionsResp8")}</li>
-          </ul>
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("professionalPartners.howDoesListingWork.answer", {
+              contactEmail: hrefFormatter(contactEmail),
+              partnersEmail: hrefFormatter(partnersEmail),
+              partnersSite: hrefFormatter(partnersSite),
+            })}
+          </Markdown>
         ),
       },
       {
-        question: t("professionalPartners.jurisdictions.howCanWeGetInvolved"),
+        question: t("professionalPartners.roleOfCitiesAndCounties.question"),
         answer: (
-          <span>
-            {t("professionalPartners.jurisdictions.howCanWeGetInvolvedResp1")}
-            <Link href={`mailto:${email}`}>{email}</Link>
-            {t("professionalPartners.jurisdictions.howCanWeGetInvolvedResp2")}
-          </span>
+          <Markdown>
+            {t("professionalPartners.roleOfCitiesAndCounties.answer", {
+              contactEmail: hrefFormatter(contactEmail),
+            })}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("professionalPartners.benefitsToCitiesAndCounties.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("professionalPartners.benefitsToCitiesAndCounties.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("professionalPartners.getMoreInvolved.question"),
+        answer: (
+          <Markdown>
+            {t("professionalPartners.getMoreInvolved.answer", {
+              contactEmail: hrefFormatter(contactEmail),
+            })}
+          </Markdown>
         ),
       },
     ],
   }
 
   return {
-    categories: [whatIsHousingPortal, whatIsTheRole, howDoesListingWork, jurisdictions],
+    categories: [partners],
   }
 }
 

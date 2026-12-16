@@ -41,7 +41,7 @@ async function main() {
     return await makeTranslateService().translate(values, {
       from: LanguagesEnum.en,
       to: language,
-      format: "html",
+      format: "text",
     })
   }
 
@@ -84,7 +84,7 @@ async function main() {
   }
 
   // Load translations
-  const localesDir = path.join(__dirname, "..", "locales")
+  const localesDir = path.join(__dirname, "../../..", "sites/public/page_content/locale_overrides")
   const englishTranslations = readJsonFile(path.join(localesDir, "general.json"))
   const spanishTranslations = readJsonFile(path.join(localesDir, "es.json"))
   const chineseTranslations = readJsonFile(path.join(localesDir, "zh.json"))

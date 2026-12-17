@@ -41,7 +41,7 @@ async function main() {
     return await makeTranslateService().translate(values, {
       from: LanguagesEnum.en,
       to: language,
-      format: "text",
+      format: "html",
     })
   }
 

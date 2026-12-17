@@ -4,16 +4,16 @@
 // Temporarily update the ui-components tsconfig to include `"module": "commonjs"`
 // example: `ts-node generate-translations es new-spanish.csv > merged-spanish-translations.json`
 const fs = require("fs")
-const general = require("../../../sites/public/page_content/locale_overrides//general.json")
-const es = require("../../../sites/public/page_content/locale_overrides//es.json")
-const zh = require("../../../sites/public/page_content/locale_overrides//zh.json")
-const vi = require("../../../sites/public/page_content/locale_overrides//vi.json")
-const tl = require("../../../sites/public/page_content/locale_overrides//tl.json")
-const ar = require("../../../sites/public/page_content/locale_overrides//ar.json")
-const bn = require("../../../sites/public/page_content/locale_overrides//bn.json")
-const ko = require("../../../sites/public/page_content/locale_overrides//ko.json")
-const hy = require("../../../sites/public/page_content/locale_overrides//hy.json")
-const fa = require("../../../sites/public/page_content/locale_overrides//fa.json")
+const general = require("../locales/general.json")
+const es = require("../locales/es.json")
+const zh = require("../locales/zh.json")
+const vi = require("../locales/vi.json")
+const tl = require("../locales/tl.json")
+const ar = require("../locales/ar.json")
+const bn = require("../locales/bn.json")
+const ko = require("../locales/ko.json")
+const hy = require("../locales/hy.json")
+const fa = require("../locales/fa.json")
 
 function main() {
   if (process.argv.length < 4) {

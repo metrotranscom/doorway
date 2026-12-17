@@ -11,7 +11,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
         sectionSubtitle: t("resources.immediateHousingAssistanceHeader"),
         cardsWithTitles: [
           {
-            title: t("counties.fullname.Alameda"),
+            title: t("counties.fullname.alameda"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.alamedaBACS")}
@@ -26,7 +26,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.ContraCosta"),
+            title: t("counties.fullname.contraCosta"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.contraCostaCHS")}
@@ -36,7 +36,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Marin"),
+            title: t("counties.fullname.marin"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.marinMCRG")}
@@ -46,7 +46,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Napa"),
+            title: t("counties.fullname.napa"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.napaNCHS")}
@@ -56,7 +56,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SanFrancisco"),
+            title: t("counties.fullname.sanFrancisco"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.sfSFSG")}
@@ -66,7 +66,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SanMateo"),
+            title: t("counties.fullname.sanMateo"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.sanMateoHS")}
@@ -76,7 +76,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SantaClara"),
+            title: t("counties.fullname.santaClara"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.santaClaraOSH")}
@@ -91,7 +91,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Solano"),
+            title: t("counties.fullname.solano"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.solanoHFS")}
@@ -101,7 +101,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Sonoma"),
+            title: t("counties.fullname.sonoma"),
             cards: [
               <ResourceCard
                 title={t("resources.immediate.sonomaHS")}
@@ -127,7 +127,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Alameda"),
+            title: t("counties.fullname.alameda"),
             cards: [
               <ResourceCard
                 title={t("resources.counseling.alamedaEden")}
@@ -137,7 +137,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SanFrancisco"),
+            title: t("counties.fullname.sanFrancisco"),
             cards: [
               <ResourceCard
                 title={t("resources.counseling.sfDAHLIA")}
@@ -147,7 +147,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SanMateo"),
+            title: t("counties.fullname.sanMateo"),
             cards: [
               <ResourceCard
                 title={t("resources.counseling.sanMateoHC")}
@@ -162,7 +162,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SantaClara"),
+            title: t("counties.fullname.santaClara"),
             cards: [
               <ResourceCard
                 title={t("resources.counseling.santaClaraHC")}
@@ -183,7 +183,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
         sectionSubtitle: t("resources.vouchers.header"),
         cardsWithTitles: [
           {
-            title: t("counties.fullname.Alameda"),
+            title: t("counties.fullname.alameda"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.alamedaHAcounty")}
@@ -210,30 +210,25 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
                 href="https://www.oakha.org/"
                 content=""
               />,
-              <ResourceCard
-                title={t("resources.vouchers.pleasantonHA")}
-                href="https://cityofpleasantonca.gov/"
-                content=""
-              />,
-              <ResourceCard
-                title={t("resources.vouchers.richmondHA")}
-                href="https://rhaca.org/"
-                content=""
-              />,
             ],
           },
           {
-            title: t("counties.fullname.ContraCosta"),
+            title: t("counties.fullname.contraCosta"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.pittsburghHA")}
                 href="https://pittsburgca.gov/"
                 content=""
               />,
+              <ResourceCard
+                title={t("resources.vouchers.richmondHA")}
+                href="https://www.richmondca.gov/"
+                content=""
+              />,
             ],
           },
           {
-            title: t("counties.fullname.Marin"),
+            title: t("counties.fullname.marin"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.marinHA")}
@@ -243,7 +238,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Napa"),
+            title: t("counties.fullname.napa"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.napaHA")}
@@ -253,7 +248,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SanFrancisco"),
+            title: t("counties.fullname.sanFrancisco"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.sfHA")}
@@ -263,12 +258,12 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SanMateo"),
+            title: t("counties.fullname.sanMateo"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.sanMateoHA")}
-                href="https://www.smcgov.org/housing/apply-housing-authority-waiting-lists"
-                content={t("resources.vouchers.sanMateoHA")}
+                href="https://www.smcgov.org/housing/"
+                content=""
               />,
               <ResourceCard
                 title={t("resources.vouchers.southSFHA")}
@@ -278,7 +273,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.SantaClara"),
+            title: t("counties.fullname.santaClara"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.santaClara")}
@@ -288,7 +283,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Solano"),
+            title: t("counties.fullname.solano"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.beniciaHA")}
@@ -313,7 +308,7 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
             ],
           },
           {
-            title: t("counties.fullname.Sonoma"),
+            title: t("counties.fullname.sonoma"),
             cards: [
               <ResourceCard
                 title={t("resources.vouchers.sonomaHA")}
@@ -330,47 +325,121 @@ export const getJurisdictionResourcesContent = (): ResourceCards | null => {
         ],
       },
       {
-        sectionTitle: t("resources.relatedHelp.title"),
+        sectionTitle: t("resources.sharedHousingResources"),
+        cardsWithTitles: [
+          {
+            title: t("counties.fullname.alameda"),
+            cards: [
+              <ResourceCard
+                title={t("resources.sharedHousingResources.alameda.title")}
+                href="https://frontporch.net/home-match/alameda/find-your-home/"
+                content={t("resources.sharedHousingResources.alameda.content")}
+              />,
+            ],
+          },
+          {
+            title: t("counties.fullname.contraCosta"),
+            cards: [
+              <ResourceCard
+                title={t("resources.sharedHousingResources.contraCosta.title")}
+                href="https://frontporch.net/home-match/contra-costa/find-your-home/"
+                content={t("resources.sharedHousingResources.contraCosta.content")}
+              />,
+            ],
+          },
+          {
+            title: t("counties.fullname.marin"),
+            cards: [
+              <ResourceCard
+                title={t("resources.sharedHousingResources.marin.title")}
+                href="https://frontporch.net/home-match/marin/find-your-home/"
+                content={t("resources.sharedHousingResources.marin.content")}
+              />,
+            ],
+          },
+          {
+            title: t("counties.fullname.sanFrancisco"),
+            cards: [
+              <ResourceCard
+                title={t("resources.sharedHousingResources.sanFrancisco.title")}
+                href="https://frontporch.net/home-match/san-francisco/find-your-home/"
+                content={t("resources.sharedHousingResources.sanFrancisco.content")}
+              />,
+            ],
+          },
+          {
+            title: t("counties.fullname.sanMateo"),
+            cards: [
+              <ResourceCard
+                title={t("resources.sharedHousingResources.sanMateo.title")}
+                href="https://hiphousing.org/programs/home-sharing-program/"
+                content={t("resources.sharedHousingResources.sanMateo.content")}
+              />,
+            ],
+          },
+          {
+            title: t("counties.fullname.santaClara"),
+            cards: [
+              <ResourceCard
+                title={t("resources.sharedHousingResources.santaClara.title")}
+                href="https://frontporch.net/home-match/santa-clara/find-your-home/"
+                content={t("resources.sharedHousingResources.santaClara.content")}
+              />,
+            ],
+          },
+        ],
+      },
+      {
+        sectionTitle: t("resources.211help"),
         sectionSubtitle: (
           <>
-            <Markdown>{t("resources.relatedHelp.header")}</Markdown>
+            <Markdown>{t("resources.211help.header")}</Markdown>
             <ul className="list-disc ml-5">
-              <li>{t("resources.relatedHelp.header1")}</li>
-              <li>{t("resources.relatedHelp.header2")}</li>
-              <li>{t("resources.relatedHelp.header3")}</li>
+              <li>{t("resources.211help.header1")}</li>
+              <li>{t("resources.211help.header2")}</li>
+              <li>{t("resources.211help.header3")}</li>
             </ul>
           </>
         ),
         cards: [
           <ResourceCard
-            title={t("resources.relatedHelp.211help")}
-            href="https://www.211bayarea.org/"
+            title={t("resources.211help.title")}
             content={
               <ul className="list-disc ml-5">
-                <li>{t("resources.relatedHelp.211help1")}</li>
-                <li>{t("resources.relatedHelp.211help2")}</li>
-                <li>{t("resources.relatedHelp.211help3")}</li>
-                <li>{t("resources.relatedHelp.211help4")}</li>
-                <li>{t("resources.relatedHelp.211help5")}</li>
-                <li>{t("resources.relatedHelp.211help6")}</li>
-                <li>{t("resources.relatedHelp.211help7")}</li>
-                <li>{t("resources.relatedHelp.211help8")}</li>
-                <li>{t("resources.relatedHelp.211help9")}</li>
-                <li>{t("resources.relatedHelp.211help10")}</li>
-                <li>{t("resources.relatedHelp.211help11")}</li>
-                <li>{t("resources.relatedHelp.211help12")}</li>
-                <li>{t("resources.relatedHelp.211help13")}</li>
-                <li>{t("resources.relatedHelp.211help14")}</li>
-                <li>{t("resources.relatedHelp.211help15")}</li>
-                <li>{t("resources.relatedHelp.211help16")}</li>
-                <li>{t("resources.relatedHelp.211help17")}</li>
-                <li>{t("resources.relatedHelp.211help18")}</li>
-                <li>{t("resources.relatedHelp.211help19")}</li>
-                <li>{t("resources.relatedHelp.211help20")}</li>
-                <li>{t("resources.relatedHelp.211help21")}</li>
-                <li>{t("resources.relatedHelp.211help22")}</li>
-                <li>{t("resources.relatedHelp.211help23")}</li>
+                <li>{t("resources.211help.content1")}</li>
+                <li>{t("resources.211help.content2")}</li>
+                <li>{t("resources.211help.content3")}</li>
+                <li>{t("resources.211help.content4")}</li>
+                <li>{t("resources.211help.content5")}</li>
+                <li>{t("resources.211help.content6")}</li>
+                <li>{t("resources.211help.content7")}</li>
+                <li>{t("resources.211help.content8")}</li>
               </ul>
+            }
+          />,
+        ],
+      },
+      {
+        sectionTitle: t("resources.nonHousingResources"),
+        cards: [
+          <ResourceCard
+            title={t("resources.nonHousingResources.transportationBenefits.title")}
+            content={
+              <Markdown>
+                {t("resources.nonHousingResources.transportationBenefits.content")}
+              </Markdown>
+            }
+          />,
+          <ResourceCard
+            title={t("resources.nonHousingResources.taxFilingSupport.title")}
+            content={
+              <Markdown>{t("resources.nonHousingResources.taxFilingSupport.content")}</Markdown>
+            }
+          />,
+          <ResourceCard
+            title={t("resources.nonHousingResources.additionalResources.title")}
+            content={
+              <Markdown>{t("resources.nonHousingResources.additionalResources.content")}</Markdown>
             }
           />,
         ],

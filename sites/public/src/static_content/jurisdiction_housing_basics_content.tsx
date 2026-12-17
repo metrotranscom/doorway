@@ -1,120 +1,410 @@
 import { t } from "@bloom-housing/ui-components"
-import { Link } from "@bloom-housing/ui-seeds"
 import Markdown from "markdown-to-jsx"
 import { FaqCategory, FaqContent } from "../patterns/FrequentlyAskedQuestions"
 
 export const getHousingBasicsContent = (): FaqContent => {
-  const howDoIGetStarted: FaqCategory = {
-    title: t("housingBasics.howDoIGetStarted"),
+  const whatDoorwayDoes: FaqCategory = {
+    title: t("doorwayHelp.whatDoorwayDoes"),
     faqs: [
       {
-        question: t("housingBasics.howDoorwayCanHelp"),
-        answer: <>{t("housingBasics.howDoorwayCanHelpResp")}</>,
+        question: t("doorwayHelp.whatDoorwayDoes.whatDoesDoorwayDo.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.whatDoorwayDoes.whatDoesDoorwayDo.answer")}
+          </Markdown>
+        ),
       },
       {
-        question: t("housingBasics.iNeedMoreHelp"),
+        question: t("doorwayHelp.whatDoorwayDoes.whatDoesNotDoorwayDo.question"),
         answer: (
-          <span>
-            {t("housingBasics.iNeedMoreHelpResp")}
-            <Link href={"/additional-resources"}>{t("housingBasics.iNeedMoreHelpRespLink")}</Link>.
-            <br />
-            <br />
-            {t("housingBasics.iNeedMoreHelpRespTip")}
-          </span>
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.whatDoorwayDoes.whatDoesNotDoorwayDo.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.whatDoorwayDoes.whatDoesAffordableMean.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.whatDoorwayDoes.whatDoesAffordableMean.answer")}
+          </Markdown>
         ),
       },
     ],
   }
 
-  const howFindApply: FaqCategory = {
-    title: t("housingBasics.howFindApply"),
+  const findingHousing: FaqCategory = {
+    title: t("doorwayHelp.findingHousing"),
     faqs: [
       {
-        question: t("housingBasics.seeDoorwayListings"),
+        question: t("doorwayHelp.findingHousing.howToSearch.question"),
         answer: (
-          <span>
-            {t("housingBasics.seeDoorwayListingsResp")}
-            <span className="text__medium-weighted">{t("nav.listings")}</span>
-            {t("housingBasics.seeDoorwayListingsResp1")}
-          </span>
+          <Markdown
+            options={{
+              overrides: {
+                ol: {
+                  component: ({ children, ...props }) => (
+                    <ol {...props} className="ml-5">
+                      {children}
+                    </ol>
+                  ),
+                },
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.findingHousing.howToSearch.answer")}
+          </Markdown>
+        ),
+      },
+    ],
+  }
+  const applyingForHousing: FaqCategory = {
+    title: t("doorwayHelp.applyingForHousing"),
+    faqs: [
+      {
+        question: t("doorwayHelp.applyingForHousing.howToApply.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ol: {
+                  component: ({ children, ...props }) => (
+                    <ol {...props} className="ml-5">
+                      {children}
+                    </ol>
+                  ),
+                },
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.howToApply.answer")}
+          </Markdown>
         ),
       },
       {
-        question: t("housingBasics.seeListingsHousehold"),
+        question: t("doorwayHelp.applyingForHousing.whatQuestionsDoYouAsk.question"),
         answer: (
-          <span>
-            <ol className="ml-5">
-              <li>{t("housingBasics.seeListingsHouseholdResp1")}</li>
-              <li>{t("housingBasics.seeListingsHouseholdResp2")}</li>
-              <ul className="ml-5">
-                <li>{t("housingBasics.seeListingsHouseholdResp2a")}</li>
-                <li>{t("housingBasics.seeListingsHouseholdResp2b")}</li>
-                <li>{t("housingBasics.seeListingsHouseholdResp2c")}</li>
-                <li>{t("housingBasics.seeListingsHouseholdResp2note")}</li>
-              </ul>
-              <li>{t("housingBasics.seeListingsHouseholdResp3")}</li>
-            </ol>
-          </span>
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.whatQuestionsDoYouAsk.answer")}
+          </Markdown>
         ),
       },
       {
-        question: t("housingBasics.applyLotteryWaitlist"),
+        question: t("doorwayHelp.applyingForHousing.howDoesIncomeAffect.question"),
         answer: (
-          <span>
-            <ol className="ml-5">
-              <li>{t("housingBasics.applyLotteryWaitlistResp1")}</li>
-              <li>{t("housingBasics.applyLotteryWaitlistResp2")}</li>
-              <li>
-                {t("housingBasics.applyLotteryWaitlistResp3")}
-                <ul className="ml-5">
-                  <li>{t("housingBasics.applyLotteryWaitlistResp3a")}</li>
-                  <li>{t("housingBasics.applyLotteryWaitlistResp3b")}</li>
-                </ul>
-              </li>
-              <li>{t("housingBasics.applyLotteryWaitlistResp4")}</li>
-              <li>{t("housingBasics.applyLotteryWaitlistResp5")}</li>
-              <Markdown
-                options={{
-                  overrides: {
-                    ul: {
-                      component: ({ children, ...props }) => (
-                        <ul {...props} className="ml-5">
-                          {children}
-                        </ul>
-                      ),
-                    },
-                  },
-                }}
-              >
-                {t("housingBasics.applyLotteryWaitlistResp6")}
-              </Markdown>
-              <li>{t("housingBasics.applyLotteryWaitlistResp7")}</li>
-            </ol>
-          </span>
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.howDoesIncomeAffect.answer")}
+          </Markdown>
         ),
       },
       {
-        question: t("housingBasics.checkApplications"),
+        question: t("doorwayHelp.applyingForHousing.howToUpdateApplication.question"),
         answer: (
-          <span>
-            {t("housingBasics.checkApplicationsResp")}
-            <br />
-            <br />
-            {t("housingBasics.checkApplicationsResp1")}
-            <ul className="ml-5">
-              <li>
-                <Link href={"https://housing.sanjoseca.gov"}>
-                  {t("housingBasics.checkApplicationsResp2")}{" "}
-                </Link>
-              </li>
-            </ul>
-          </span>
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.howToUpdateApplication.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.applyingForHousing.howDoLotteriesWork.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.howDoLotteriesWork.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.applyingForHousing.howToKnowApplicationReceived.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.howToKnowApplicationReceived.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.applyingForHousing.howToImproveChances.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.applyingForHousing.howToImproveChances.answer")}
+          </Markdown>
+        ),
+      },
+    ],
+  }
+  const haveTechnicalChallenges: FaqCategory = {
+    title: t("doorwayHelp.haveTechnicalChallenges"),
+    faqs: [
+      {
+        question: t("doorwayHelp.haveTechnicalChallenges.howToResetPassword.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ol: {
+                  component: ({ children, ...props }) => (
+                    <ol {...props} className="ml-5">
+                      {children}
+                    </ol>
+                  ),
+                },
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.haveTechnicalChallenges.howToResetPassword.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.haveTechnicalChallenges.whatToDoIfTechnicalProblems.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ol: {
+                  component: ({ children, ...props }) => (
+                    <ol {...props} className="ml-5">
+                      {children}
+                    </ol>
+                  ),
+                },
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.haveTechnicalChallenges.whatToDoIfTechnicalProblems.answer")}
+          </Markdown>
+        ),
+      },
+    ],
+  }
+  const afterYouApply: FaqCategory = {
+    title: t("doorwayHelp.afterYouApply"),
+    faqs: [
+      {
+        question: t("doorwayHelp.afterYouApply.whatHappensAfterIApply.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.afterYouApply.whatHappensAfterIApply.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.afterYouApply.whatIdentificationIsNeeded.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.afterYouApply.whatIdentificationIsNeeded.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.afterYouApply.whatOtherPaperwork.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.afterYouApply.whatOtherPaperwork.answer")}
+          </Markdown>
+        ),
+      },
+      {
+        question: t("doorwayHelp.afterYouApply.howToKeepAUnit.question"),
+        answer: (
+          <Markdown
+            options={{
+              overrides: {
+                ul: {
+                  component: ({ children, ...props }) => (
+                    <ul {...props} className="ml-5">
+                      {children}
+                    </ul>
+                  ),
+                },
+              },
+            }}
+          >
+            {t("doorwayHelp.afterYouApply.howToKeepAUnit.answer")}
+          </Markdown>
         ),
       },
     ],
   }
 
   return {
-    categories: [howDoIGetStarted, howFindApply],
+    categories: [
+      whatDoorwayDoes,
+      findingHousing,
+      applyingForHousing,
+      haveTechnicalChallenges,
+      afterYouApply,
+    ],
   }
 }
